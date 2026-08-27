@@ -1,9 +1,28 @@
 <?php
 // This file is part of Moodle - http://moodle.org/
+//
+// Moodle is free software: you can redistribute it and/or modify
+// it under the terms of the GNU General Public License as published by
+// the Free Software Foundation, either version 3 of the License, or
+// (at your option) any later version.
+//
+// Moodle is distributed in the hope that it will be useful,
+// but WITHOUT ANY WARRANTY; without even the implied warranty of
+// MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+// GNU General Public License for more details.
+//
+// You should have received a copy of the GNU General Public License
+// along with Moodle.  If not, see <https://www.gnu.org/licenses/>.
+
+/**
+ * Scheduled task to audit user passwords against a list of leaked passwords.
+ *
+ * @package    local_didactic_leakedpasswords
+ * @copyright  2026 Labtica <tecnologia@labtica.com>
+ * @license    http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
+ */
 
 namespace local_didactic_leakedpasswords\task;
-
-defined('MOODLE_INTERNAL') || die();
 
 /**
  * Scheduled task to audit user passwords against a list of leaked passwords.
@@ -13,7 +32,6 @@ defined('MOODLE_INTERNAL') || die();
  * @license    http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
 class check_leaked_passwords_task extends \core\task\scheduled_task {
-
     /**
      * Get task name for admin display.
      *
@@ -75,7 +93,13 @@ class check_leaked_passwords_task extends \core\task\scheduled_task {
         $sendemail = ($emailenabled === false || !empty($emailenabled));
 
         $sql = "deleted = 0 AND suspended = 0 AND auth IN ('manual', 'email')";
-        $rs = $DB->get_recordset_select('user', $sql, null, 'id ASC', 'id, username, password, email, firstname, lastname, lang, auth');
+        $rs = $DB->get_recordset_select(
+            'user',
+            $sql,
+            null,
+            'id ASC',
+            'id, username, password, email, firstname, lastname, lang, auth'
+        );
 
         $matchesfound = 0;
         $totalscanned = 0;
@@ -91,7 +115,8 @@ class check_leaked_passwords_task extends \core\task\scheduled_task {
             foreach ($leakedpasswords as $leakedpass) {
                 if (validate_internal_user_password($user, $leakedpass)) {
                     $matchesfound++;
-                    mtrace("local_didactic_leakedpasswords: MATCH FOUND for user ID {$user->id} ({$user->username}). Resetting password...");
+                    mtrace("local_didactic_leakedpasswords: MATCH FOUND for user ID {$user->id} " .
+                        "({$user->username}). Resetting password...");
 
                     // 1. Generate a new secure random password.
                     $newpassword = generate_password(12);
@@ -142,7 +167,8 @@ class check_leaked_passwords_task extends \core\task\scheduled_task {
 
                     $resetusers[] = "ID {$user->id} ({$user->username} <{$user->email}>)";
 
-                    mtrace("local_didactic_leakedpasswords: Password reset complete for {$user->username}. Email notification: " . ($sendemail ? ($emailsent ? 'Sent' : 'Failed') : 'Disabled'));
+                    mtrace("local_didactic_leakedpasswords: Password reset complete for {$user->username}. " .
+                        "Email notification: " . ($sendemail ? ($emailsent ? 'Sent' : 'Failed') : 'Disabled'));
 
                     // Stop checking further leaked passwords for this user.
                     break;
@@ -151,7 +177,8 @@ class check_leaked_passwords_task extends \core\task\scheduled_task {
         }
         $rs->close();
 
-        mtrace("local_didactic_leakedpasswords: Task execution completed. Total users scanned: {$totalscanned}. Matches detected & reset: {$matchesfound}.");
+        mtrace("local_didactic_leakedpasswords: Task execution completed. Total users scanned: " .
+            "{$totalscanned}. Matches detected & reset: {$matchesfound}.");
 
         if (!empty($resetusers)) {
             mtrace("local_didactic_leakedpasswords: List of users whose password was changed:");

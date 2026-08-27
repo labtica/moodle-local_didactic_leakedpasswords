@@ -14,6 +14,14 @@
 // You should have received a copy of the GNU General Public License
 // along with Moodle.  If not, see <http://www.gnu.org/licenses/>.
 
+/**
+ * CLI script to test user passwords against the leaked passwords list.
+ *
+ * @package    local_didactic_leakedpasswords
+ * @copyright  2026 Labtica <tecnologia@labtica.com>
+ * @license    http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
+ */
+
 define('CLI_SCRIPT', true);
 
 require_once(__DIR__ . '/../../../config.php');
@@ -21,7 +29,7 @@ require_once($CFG->libdir . '/clilib.php');
 require_once($CFG->libdir . '/moodlelib.php');
 
 // Bootstrapping CLI checks.
-list($options, $unrecognized) = cli_get_params(
+[$options, $unrecognized] = cli_get_params(
     [
         'help' => false,
         'password' => '',
