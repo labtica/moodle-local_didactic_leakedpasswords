@@ -135,7 +135,7 @@ class check_leaked_passwords_task extends \core\task\scheduled_task {
                     $logrecord->timecreated = time();
 
                     try {
-                        $DB->insert_record('local_didactic_lp_log', $logrecord);
+                        $DB->insert_record('local_didactic_leakedpasswords_log', $logrecord);
                     } catch (\Exception $e) {
                         mtrace('local_didactic_leakedpasswords: Warning - could not insert audit log record: ' . $e->getMessage());
                     }

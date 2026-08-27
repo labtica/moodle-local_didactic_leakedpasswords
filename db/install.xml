@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" ?>
 <XMLDB PATH="local/didactic_leakedpasswords/db" VERSION="2026073000" COMMENT="XMLDB file for Moodle local_didactic_leakedpasswords">
   <TABLES>
-    <TABLE NAME="local_didactic_lp_log" COMMENT="Audit log for users identified with leaked passwords">
+    <TABLE NAME="local_didactic_leakedpasswords_log" COMMENT="Audit log for users identified with leaked passwords">
       <FIELDS>
         <FIELD NAME="id" TYPE="int" LENGTH="10" NOTNULL="true" SEQUENCE="true"/>
         <FIELD NAME="userid" TYPE="int" LENGTH="10" NOTNULL="true" SEQUENCE="false"/>

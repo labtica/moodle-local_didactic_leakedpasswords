@@ -46,17 +46,17 @@ class provider implements
      */
     public static function get_metadata(collection $collection): collection {
         $collection->add_database_table(
-            'local_didactic_lp_log',
+            'local_didactic_leakedpasswords_log',
             [
-                'id' => 'privacy:metadata:local_didactic_lp_log:id',
-                'userid' => 'privacy:metadata:local_didactic_lp_log:userid',
-                'username' => 'privacy:metadata:local_didactic_lp_log:username',
-                'email' => 'privacy:metadata:local_didactic_lp_log:email',
-                'leaked_password_ref' => 'privacy:metadata:local_didactic_lp_log:leaked_password_ref',
-                'status' => 'privacy:metadata:local_didactic_lp_log:status',
-                'timecreated' => 'privacy:metadata:local_didactic_lp_log:timecreated',
+                'id' => 'privacy:metadata:local_didactic_leakedpasswords_log:id',
+                'userid' => 'privacy:metadata:local_didactic_leakedpasswords_log:userid',
+                'username' => 'privacy:metadata:local_didactic_leakedpasswords_log:username',
+                'email' => 'privacy:metadata:local_didactic_leakedpasswords_log:email',
+                'leaked_password_ref' => 'privacy:metadata:local_didactic_leakedpasswords_log:leaked_password_ref',
+                'status' => 'privacy:metadata:local_didactic_leakedpasswords_log:status',
+                'timecreated' => 'privacy:metadata:local_didactic_leakedpasswords_log:timecreated',
             ],
-            'privacy:metadata:local_didactic_lp_log'
+            'privacy:metadata:local_didactic_leakedpasswords_log'
         );
 
         return $collection;
@@ -73,7 +73,7 @@ class provider implements
 
         $sql = "SELECT ctx.id
                   FROM {context} ctx
-                  JOIN {local_didactic_lp_log} log ON ctx.instanceid = log.userid AND ctx.contextlevel = :contextlevel
+                  JOIN {local_didactic_leakedpasswords_log} log ON ctx.instanceid = log.userid AND ctx.contextlevel = :contextlevel
                  WHERE log.userid = :userid";
 
         $params = [
@@ -99,7 +99,7 @@ class provider implements
         }
 
         $sql = "SELECT userid
-                  FROM {local_didactic_lp_log}
+                  FROM {local_didactic_leakedpasswords_log}
                  WHERE userid = :userid";
 
         $params = ['userid' => $context->instanceid];
@@ -122,7 +122,7 @@ class provider implements
             return;
         }
 
-        $records = $DB->get_records('local_didactic_lp_log', ['userid' => $user->id], 'id ASC');
+        $records = $DB->get_records('local_didactic_leakedpasswords_log', ['userid' => $user->id], 'id ASC');
         if (empty($records)) {
             return;
         }
@@ -157,7 +157,7 @@ class provider implements
             return;
         }
 
-        $DB->delete_records('local_didactic_lp_log', ['userid' => $context->instanceid]);
+        $DB->delete_records('local_didactic_leakedpasswords_log', ['userid' => $context->instanceid]);
     }
 
     /**
@@ -180,7 +180,7 @@ class provider implements
         }
 
         list($insql, $params) = $DB->get_in_or_equal($userids, SQL_PARAMS_NAMED);
-        $DB->delete_records_select('local_didactic_lp_log', "userid {$insql}", $params);
+        $DB->delete_records_select('local_didactic_leakedpasswords_log', "userid {$insql}", $params);
     }
 
     /**
@@ -198,6 +198,6 @@ class provider implements
             return;
         }
 
-        $DB->delete_records('local_didactic_lp_log', ['userid' => $userid]);
+        $DB->delete_records('local_didactic_leakedpasswords_log', ['userid' => $userid]);
     }
 }

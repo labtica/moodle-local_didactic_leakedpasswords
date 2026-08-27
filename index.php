@@ -110,7 +110,7 @@ $selectsql = implode(' AND ', $conditions);
 
 // Handle Excel Export
 if ($export === 'excel') {
-    $allrecords = $DB->get_records_select('local_didactic_lp_log', $selectsql, $params, 'id DESC');
+    $allrecords = $DB->get_records_select('local_didactic_leakedpasswords_log', $selectsql, $params, 'id DESC');
     $exportdata = [];
     foreach ($allrecords as $rec) {
         $exportdata[] = [
@@ -138,8 +138,8 @@ if ($export === 'excel') {
 $page = optional_param('page', 0, PARAM_INT);
 $perpage = 30;
 
-$totalrecords = $DB->count_records_select('local_didactic_lp_log', $selectsql, $params);
-$records = $DB->get_records_select('local_didactic_lp_log', $selectsql, $params, 'id DESC', '*', $page * $perpage, $perpage);
+$totalrecords = $DB->count_records_select('local_didactic_leakedpasswords_log', $selectsql, $params);
+$records = $DB->get_records_select('local_didactic_leakedpasswords_log', $selectsql, $params, 'id DESC', '*', $page * $perpage, $perpage);
 
 if ($records) {
     // Export button
