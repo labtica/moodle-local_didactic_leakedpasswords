@@ -98,24 +98,13 @@ $string['no_logs_found'] = '找不到審計記錄。';
 
 $string['pluginname'] = '外洩密碼檢測 (Didactic)';
 
-$string['task_check_leaked_passwords'] = '審計使用者外洩密碼';
-
-
 $string['privacy:metadata'] = '外洩密碼檢測外掛記錄有關密碼重設的審計資料以識別受損帳戶，但不會在外部共用或匯出此資料。';
-
 $string['privacy:metadata:local_didactic_leakedpasswords_log'] = '儲存與弱密碼或外洩密碼匹配並已被重設的使用者資訊的日誌表。';
-
 $string['privacy:metadata:local_didactic_leakedpasswords_log:email'] = '受影響使用者的電子郵件地址。';
-
 $string['privacy:metadata:local_didactic_leakedpasswords_log:id'] = '日誌記錄的識別碼。';
-
 $string['privacy:metadata:local_didactic_leakedpasswords_log:leaked_password_ref'] = '檢測到的弱密碼或外洩密碼模式。';
-
 $string['privacy:metadata:local_didactic_leakedpasswords_log:status'] = '通知發送狀態（例如：email_sent、email_failed、email_disabled）。';
-
 $string['privacy:metadata:local_didactic_leakedpasswords_log:timecreated'] = '建立密碼重設和日誌記錄的時間戳記。';
-
-
 $string['privacy:metadata:local_didactic_leakedpasswords_log:userid'] = '被重設密碼的使用者 ID。';
-
 $string['privacy:metadata:local_didactic_leakedpasswords_log:username'] = '受影響帳戶的使用者名稱。';
+$string['task_check_leaked_passwords'] = '審計使用者外洩密碼';

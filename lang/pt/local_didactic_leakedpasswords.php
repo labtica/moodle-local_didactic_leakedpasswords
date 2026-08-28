@@ -98,24 +98,13 @@ $string['no_logs_found'] = 'Nenhum registo de auditoria encontrado.';
 
 $string['pluginname'] = 'Deteção de Palavras-passe Vulneráveis (Didactic)';
 
-$string['task_check_leaked_passwords'] = 'Auditar utilizadores quanto a palavras-passe vulneráveis';
-
-
 $string['privacy:metadata'] = 'O plugin de Deteção de Palavras-passe Comprometidas regista dados de auditoria sobre redefinições de palavras-passe para identificar contas comprometidas, mas não partilha nem exporta estes dados externamente.';
-
 $string['privacy:metadata:local_didactic_leakedpasswords_log'] = 'Tabela de registos que armazena informações sobre utilizadores cujas palavras-passe coincidiram com palavras-passe comprometidas e foram redefinidas.';
-
 $string['privacy:metadata:local_didactic_leakedpasswords_log:email'] = 'O endereço de e-mail do utilizador afetado.';
-
 $string['privacy:metadata:local_didactic_leakedpasswords_log:id'] = 'O identificador do registo.';
-
 $string['privacy:metadata:local_didactic_leakedpasswords_log:leaked_password_ref'] = 'O padrão de palavra-passe comprometida que foi detetado.';
-
 $string['privacy:metadata:local_didactic_leakedpasswords_log:status'] = 'O estado do envio da notificação (ex.: email_sent, email_failed, email_disabled).';
-
 $string['privacy:metadata:local_didactic_leakedpasswords_log:timecreated'] = 'A data e hora em que a redefinição de palavra-passe e o registo foram efetuados.';
-
-
 $string['privacy:metadata:local_didactic_leakedpasswords_log:userid'] = 'O ID do utilizador cuja palavra-passe foi redefinida.';
-
 $string['privacy:metadata:local_didactic_leakedpasswords_log:username'] = 'O nome de utilizador da conta afetada.';
+$string['task_check_leaked_passwords'] = 'Auditar utilizadores quanto a palavras-passe vulneráveis';

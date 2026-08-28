@@ -98,24 +98,13 @@ $string['no_logs_found'] = 'Keine Protokolleinträge gefunden.';
 
 $string['pluginname'] = 'Erkennung kompromittierter Passwörter (Didactic)';
 
-$string['task_check_leaked_passwords'] = 'Nutzerkonten auf kompromittierte Passwörter überprüfen';
-
-
 $string['privacy:metadata'] = 'Das Plugin zur Erkennung kompromittierter Passwörter protokolliert Daten über Passwort-Rücksetzungen zur Identifizierung gefährdeter Konten, gibt diese Daten jedoch nicht an Dritte weiter.';
-
 $string['privacy:metadata:local_didactic_leakedpasswords_log'] = 'Protokolltabelle zur Speicherung von Informationen über Nutzer/innen, deren Passwörter mit schwachen oder kompromittierten Passwörtern übereinstimmten und zurückgesetzt wurden.';
-
 $string['privacy:metadata:local_didactic_leakedpasswords_log:email'] = 'Die E-Mail-Adresse des/der betroffenen Nutzers/Nutzerin.';
-
 $string['privacy:metadata:local_didactic_leakedpasswords_log:id'] = 'Die Kennung des Protokolldatensatzes.';
-
 $string['privacy:metadata:local_didactic_leakedpasswords_log:leaked_password_ref'] = 'Das erkannte schwache oder kompromittierte Passwortmuster.';
-
 $string['privacy:metadata:local_didactic_leakedpasswords_log:status'] = 'Der Übermittlungsstatus der Benachrichtigung (z. B. email_sent, email_failed, email_disabled).';
-
 $string['privacy:metadata:local_didactic_leakedpasswords_log:timecreated'] = 'Der Zeitstempel, an dem die Passwortrücksetzung und der Protokolleintrag erstellt wurden.';
-
-
 $string['privacy:metadata:local_didactic_leakedpasswords_log:userid'] = 'Die ID des/der Nutzers/Nutzerin, dessen/deren Passwort zurückgesetzt wurde.';
-
 $string['privacy:metadata:local_didactic_leakedpasswords_log:username'] = 'Der Anmeldename des betroffenen Kontos.';
+$string['task_check_leaked_passwords'] = 'Nutzerkonten auf kompromittierte Passwörter überprüfen';

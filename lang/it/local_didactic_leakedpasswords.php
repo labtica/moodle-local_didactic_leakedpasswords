@@ -98,24 +98,13 @@ $string['no_logs_found'] = 'Nessun record di audit trovato.';
 
 $string['pluginname'] = 'Rilevamento Password Compromesse (Didactic)';
 
-$string['task_check_leaked_passwords'] = 'Verifica utenti per password compromesse';
-
-
 $string['privacy:metadata'] = 'Il plugin di rilevamento delle password compromesse registra i dati di audit relativi alle reimpostazioni delle password per identificare gli account compromessi, ma non condivide né esporta questi dati all\'esterno.';
-
 $string['privacy:metadata:local_didactic_leakedpasswords_log'] = 'Tabella di log che memorizza informazioni sugli utenti le cui password corrispondevano a password compromesse e sono state reimpostate.';
-
 $string['privacy:metadata:local_didactic_leakedpasswords_log:email'] = 'L\'indirizzo email dell\'utente interessato.';
-
 $string['privacy:metadata:local_didactic_leakedpasswords_log:id'] = 'L\'identificativo del record di log.';
-
 $string['privacy:metadata:local_didactic_leakedpasswords_log:leaked_password_ref'] = 'Il modello di password debole o compromessa rilevato.';
-
 $string['privacy:metadata:local_didactic_leakedpasswords_log:status'] = 'Lo stato di invio della notifica (es. email_sent, email_failed, email_disabled).';
-
 $string['privacy:metadata:local_didactic_leakedpasswords_log:timecreated'] = 'La data e l\'ora in cui sono state create la reimpostazione della password e la voce di log.';
-
-
 $string['privacy:metadata:local_didactic_leakedpasswords_log:userid'] = 'L\'ID dell\'utente la cui password è stata reimpostata.';
-
 $string['privacy:metadata:local_didactic_leakedpasswords_log:username'] = 'Il nome utente dell\'account interessato.';
+$string['task_check_leaked_passwords'] = 'Verifica utenti per password compromesse';

@@ -98,24 +98,13 @@ $string['no_logs_found'] = 'Записи аудита не найдены.';
 
 $string['pluginname'] = 'Обнаружение скомпрометированных паролей (Didactic)';
 
-$string['task_check_leaked_passwords'] = 'Проверка пользователей на скомпрометированные пароли';
-
-
 $string['privacy:metadata'] = 'Плагин обнаружения скомпрометированных паролей сохраняет данные аудита о сбросах паролей для выявления уязвимых учетных записей, но не передает и не экспортирует эти данные третьим лицам.';
-
 $string['privacy:metadata:local_didactic_leakedpasswords_log'] = 'Таблица журнала, содержащая информацию о пользователях, чьи пароли совпали со скомпрометированными и были сброшены.';
-
 $string['privacy:metadata:local_didactic_leakedpasswords_log:email'] = 'Адрес электронной почты затронутого пользователя.';
-
 $string['privacy:metadata:local_didactic_leakedpasswords_log:id'] = 'Идентификатор записи журнала.';
-
 $string['privacy:metadata:local_didactic_leakedpasswords_log:leaked_password_ref'] = 'Обнаруженный шаблон скомпрометированного пароля.';
-
 $string['privacy:metadata:local_didactic_leakedpasswords_log:status'] = 'Статус отправки уведомления (например, email_sent, email_failed, email_disabled).';
-
 $string['privacy:metadata:local_didactic_leakedpasswords_log:timecreated'] = 'Временная метка сброса пароля и создания записи в журнале.';
-
-
 $string['privacy:metadata:local_didactic_leakedpasswords_log:userid'] = 'ID пользователя, чей пароль был сброшен.';
-
 $string['privacy:metadata:local_didactic_leakedpasswords_log:username'] = 'Имя пользователя затронутой учетной записи.';
+$string['task_check_leaked_passwords'] = 'Проверка пользователей на скомпрометированные пароли';

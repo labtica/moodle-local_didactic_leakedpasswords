@@ -103,24 +103,13 @@ $string['no_logs_found'] = 'No se encontraron registros de auditoría.';
 
 $string['pluginname'] = 'Detección de Contraseñas Débiles (Didactic)';
 
-$string['task_check_leaked_passwords'] = 'Auditar usuarios por contraseñas débiles';
-
-
 $string['privacy:metadata'] = 'El plugin de detección de contraseñas débiles registra datos de auditoría sobre los restablecimientos de contraseña para identificar cuentas comprometidas, pero no comparte ni exporta estos datos externamente.';
-
 $string['privacy:metadata:local_didactic_leakedpasswords_log'] = 'Tabla de registros que almacena información sobre los usuarios cuyas contraseñas coincidieron con contraseñas débiles y fueron restablecidas.';
-
 $string['privacy:metadata:local_didactic_leakedpasswords_log:email'] = 'Correo electrónico del usuario afectado.';
-
 $string['privacy:metadata:local_didactic_leakedpasswords_log:id'] = 'Identificador del registro de auditoría.';
-
 $string['privacy:metadata:local_didactic_leakedpasswords_log:leaked_password_ref'] = 'Referencia o patrón de contraseña débil que fue detectada.';
-
 $string['privacy:metadata:local_didactic_leakedpasswords_log:status'] = 'Estado del envío de la notificación (por ejemplo: email_sent, email_failed, email_disabled).';
-
 $string['privacy:metadata:local_didactic_leakedpasswords_log:timecreated'] = 'Marca de tiempo en la que se realizó el restablecimiento y se generó el registro.';
-
-
 $string['privacy:metadata:local_didactic_leakedpasswords_log:userid'] = 'ID del usuario cuya contraseña fue restablecida.';
-
 $string['privacy:metadata:local_didactic_leakedpasswords_log:username'] = 'Nombre de usuario de la cuenta afectada.';
+$string['task_check_leaked_passwords'] = 'Auditar usuarios por contraseñas débiles';

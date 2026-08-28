@@ -102,24 +102,13 @@ $string['no_logs_found'] = 'No audit records found.';
 
 $string['pluginname'] = 'Leaked Passwords Detection (Didactic)';
 
-$string['task_check_leaked_passwords'] = 'Audit users for leaked passwords';
-
-
 $string['privacy:metadata'] = 'The Leaked Passwords Detection plugin logs audit data about password resets to identify compromised accounts, but does not share or export this data externally.';
-
 $string['privacy:metadata:local_didactic_leakedpasswords_log'] = 'Log table storing information about users whose passwords matched weak or leaked passwords and were reset.';
-
 $string['privacy:metadata:local_didactic_leakedpasswords_log:email'] = 'The email address of the affected user.';
-
 $string['privacy:metadata:local_didactic_leakedpasswords_log:id'] = 'The identifier of the log record.';
-
 $string['privacy:metadata:local_didactic_leakedpasswords_log:leaked_password_ref'] = 'The weak or leaked password pattern that was detected.';
-
 $string['privacy:metadata:local_didactic_leakedpasswords_log:status'] = 'The notification delivery status (e.g. email_sent, email_failed, email_disabled).';
-
 $string['privacy:metadata:local_didactic_leakedpasswords_log:timecreated'] = 'The timestamp when the password reset and log entry were created.';
-
-
 $string['privacy:metadata:local_didactic_leakedpasswords_log:userid'] = 'The ID of the user whose password was reset.';
-
 $string['privacy:metadata:local_didactic_leakedpasswords_log:username'] = 'The username of the affected account.';
+$string['task_check_leaked_passwords'] = 'Audit users for leaked passwords';

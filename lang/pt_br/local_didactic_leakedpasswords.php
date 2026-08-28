@@ -98,24 +98,13 @@ $string['no_logs_found'] = 'Nenhum registro de auditoria encontrado.';
 
 $string['pluginname'] = 'Detecção de Senhas Vazadas (Didactic)';
 
-$string['task_check_leaked_passwords'] = 'Auditar usuários para senhas vazadas';
-
-
 $string['privacy:metadata'] = 'O plugin de detecção de senhas vazadas registra dados de auditoria sobre redefinições de senha para identificar contas comprometidas, mas não compartilha nem exporta esses dados externamente.';
-
 $string['privacy:metadata:local_didactic_leakedpasswords_log'] = 'Tabela de registros que armazena informações sobre usuários cujas senhas coincidiram com senhas vazadas e foram redefinidas.';
-
 $string['privacy:metadata:local_didactic_leakedpasswords_log:email'] = 'O endereço de e-mail do usuário afetado.';
-
 $string['privacy:metadata:local_didactic_leakedpasswords_log:id'] = 'O identificador do registro.';
-
 $string['privacy:metadata:local_didactic_leakedpasswords_log:leaked_password_ref'] = 'O padrão de senha vazada que foi detectado.';
-
 $string['privacy:metadata:local_didactic_leakedpasswords_log:status'] = 'O status do envio da notificação (ex.: email_sent, email_failed, email_disabled).';
-
 $string['privacy:metadata:local_didactic_leakedpasswords_log:timecreated'] = 'A data e hora em que a redefinição de senha e o registro foram criados.';
-
-
 $string['privacy:metadata:local_didactic_leakedpasswords_log:userid'] = 'O ID do usuário cuja senha foi redefinida.';
-
 $string['privacy:metadata:local_didactic_leakedpasswords_log:username'] = 'O nome de usuário da conta afetada.';
+$string['task_check_leaked_passwords'] = 'Auditar usuários para senhas vazadas';

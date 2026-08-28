@@ -98,24 +98,13 @@ $string['no_logs_found'] = '監査ログが見つかりませんでした。';
 
 $string['pluginname'] = '流出パスワード検知 (Didactic)';
 
-$string['task_check_leaked_passwords'] = '流出パスワードのユーザー監査';
-
-
 $string['privacy:metadata'] = '流出パスワード検知プラグインは、侵害されたアカウントを特定するためにパスワードリセットに関する監査データを記録しますが、このデータを外部と共有またはエクスポートすることはありません。';
-
 $string['privacy:metadata:local_didactic_leakedpasswords_log'] = '脆弱または流出したパスワードと一致し、リセットされたユーザーに関する情報を保存するログテーブルです。';
-
 $string['privacy:metadata:local_didactic_leakedpasswords_log:email'] = '該当ユーザーのメールアドレス。';
-
 $string['privacy:metadata:local_didactic_leakedpasswords_log:id'] = 'ログレコードの識別子。';
-
 $string['privacy:metadata:local_didactic_leakedpasswords_log:leaked_password_ref'] = '検知された脆弱または流出パスワードのパターン。';
-
 $string['privacy:metadata:local_didactic_leakedpasswords_log:status'] = '通知の送信ステータス (例: email_sent, email_failed, email_disabled)。';
-
 $string['privacy:metadata:local_didactic_leakedpasswords_log:timecreated'] = 'パスワードリセットおよびログエントリが作成された日時。';
-
-
 $string['privacy:metadata:local_didactic_leakedpasswords_log:userid'] = 'パスワードがリセットされたユーザーのID。';
-
 $string['privacy:metadata:local_didactic_leakedpasswords_log:username'] = '該当アカウントのユーザー名。';
+$string['task_check_leaked_passwords'] = '流出パスワードのユーザー監査';
