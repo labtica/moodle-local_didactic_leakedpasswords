@@ -96,7 +96,7 @@ $string['log_username'] = 'Nom d\'utilisateur';
 
 $string['no_logs_found'] = 'Aucun enregistrement d\'audit trouvé.';
 
-$string['pluginname'] = 'Détection des mots de passe compromis (Didactic)';
+$string['pluginname'] = 'Audit de sécurité des mots de passe';
 
 $string['privacy:metadata'] = 'Le plugin de détection des mots de passe compromis enregistre des données d\'audit sur les réinitialisations de mots de passe pour identifier les comptes vulnérables, mais ne partage ni n\'exporte ces données en externe.';
 $string['privacy:metadata:local_didactic_leakedpasswords_log'] = 'Table de journalisation stockant les informations relatives aux utilisateurs dont les mots de passe correspondaient à des mots de passe compromis et ont été réinitialisés.';

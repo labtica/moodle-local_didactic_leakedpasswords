@@ -101,7 +101,7 @@ $string['log_username'] = 'Nombre de usuario';
 
 $string['no_logs_found'] = 'No se encontraron registros de auditoría.';
 
-$string['pluginname'] = 'Detección de Contraseñas Débiles (Didactic)';
+$string['pluginname'] = 'Auditoría de Seguridad de Contraseñas';
 
 $string['privacy:metadata'] = 'El plugin de detección de contraseñas débiles registra datos de auditoría sobre los restablecimientos de contraseña para identificar cuentas comprometidas, pero no comparte ni exporta estos datos externamente.';
 $string['privacy:metadata:local_didactic_leakedpasswords_log'] = 'Tabla de registros que almacena información sobre los usuarios cuyas contraseñas coincidieron con contraseñas débiles y fueron restablecidas.';

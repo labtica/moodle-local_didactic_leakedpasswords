@@ -96,7 +96,7 @@ $string['log_username'] = 'Nome de utilizador';
 
 $string['no_logs_found'] = 'Nenhum registo de auditoria encontrado.';
 
-$string['pluginname'] = 'Deteção de Palavras-passe Vulneráveis (Didactic)';
+$string['pluginname'] = 'Auditoria de Segurança de Palavras-passe';
 
 $string['privacy:metadata'] = 'O plugin de Deteção de Palavras-passe Comprometidas regista dados de auditoria sobre redefinições de palavras-passe para identificar contas comprometidas, mas não partilha nem exporta estes dados externamente.';
 $string['privacy:metadata:local_didactic_leakedpasswords_log'] = 'Tabela de registos que armazena informações sobre utilizadores cujas palavras-passe coincidiram com palavras-passe comprometidas e foram redefinidas.';

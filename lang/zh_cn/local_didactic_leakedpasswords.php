@@ -96,7 +96,7 @@ $string['log_username'] = '用户名';
 
 $string['no_logs_found'] = '未找到审计记录。';
 
-$string['pluginname'] = '泄露密码检测 (Didactic)';
+$string['pluginname'] = '密码安全审计';
 
 $string['privacy:metadata'] = '泄露密码检测插件记录有关密码重置的审计数据以识别受损账户，但不会在外部共享或导出此数据。';
 $string['privacy:metadata:local_didactic_leakedpasswords_log'] = '存储与弱密码或泄露密码匹配并已被重置的用户信息的日志表。';

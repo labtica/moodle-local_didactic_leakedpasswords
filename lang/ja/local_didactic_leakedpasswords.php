@@ -96,7 +96,7 @@ $string['log_username'] = 'ユーザー名';
 
 $string['no_logs_found'] = '監査ログが見つかりませんでした。';
 
-$string['pluginname'] = '流出パスワード検知 (Didactic)';
+$string['pluginname'] = 'パスワードセキュリティ監査';
 
 $string['privacy:metadata'] = '流出パスワード検知プラグインは、侵害されたアカウントを特定するためにパスワードリセットに関する監査データを記録しますが、このデータを外部と共有またはエクスポートすることはありません。';
 $string['privacy:metadata:local_didactic_leakedpasswords_log'] = '脆弱または流出したパスワードと一致し、リセットされたユーザーに関する情報を保存するログテーブルです。';

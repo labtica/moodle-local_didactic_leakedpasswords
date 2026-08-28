@@ -96,7 +96,7 @@ $string['log_username'] = '使用者名稱';
 
 $string['no_logs_found'] = '找不到審計記錄。';
 
-$string['pluginname'] = '外洩密碼檢測 (Didactic)';
+$string['pluginname'] = '密碼安全稽核';
 
 $string['privacy:metadata'] = '外洩密碼檢測外掛記錄有關密碼重設的審計資料以識別受損帳戶，但不會在外部共用或匯出此資料。';
 $string['privacy:metadata:local_didactic_leakedpasswords_log'] = '儲存與弱密碼或外洩密碼匹配並已被重設的使用者資訊的日誌表。';

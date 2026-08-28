@@ -96,7 +96,7 @@ $string['log_username'] = 'Nome de usuário';
 
 $string['no_logs_found'] = 'Nenhum registro de auditoria encontrado.';
 
-$string['pluginname'] = 'Detecção de Senhas Vazadas (Didactic)';
+$string['pluginname'] = 'Auditoria de Segurança de Senhas';
 
 $string['privacy:metadata'] = 'O plugin de detecção de senhas vazadas registra dados de auditoria sobre redefinições de senha para identificar contas comprometidas, mas não compartilha nem exporta esses dados externamente.';
 $string['privacy:metadata:local_didactic_leakedpasswords_log'] = 'Tabela de registros que armazena informações sobre usuários cujas senhas coincidiram com senhas vazadas e foram redefinidas.';

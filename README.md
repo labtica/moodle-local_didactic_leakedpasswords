@@ -1,4 +1,4 @@
-# Leaked Passwords Detection (Didactic)
+# Password Security Audit
 
 `local_didactic_leakedpasswords`
 
@@ -29,7 +29,7 @@ A Moodle local plugin that allows site administrators to audit user accounts aga
 
 1. Copy the plugin folder into your Moodle installation under `local/didactic_leakedpasswords`.
 2. Visit **Site Administration > Notifications** to complete the database upgrade.
-3. Go to **Site Administration > Plugins > Local plugins > Leaked Passwords Detection (Didactic)** to configure your settings.
+3. Go to **Site Administration > Plugins > Local plugins > Password Security Audit** to configure your settings.
 
 ---
 

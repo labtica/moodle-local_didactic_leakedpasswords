@@ -100,7 +100,7 @@ $string['log_username'] = 'Username';
 
 $string['no_logs_found'] = 'No audit records found.';
 
-$string['pluginname'] = 'Leaked Passwords Detection (Didactic)';
+$string['pluginname'] = 'Password Security Audit';
 
 $string['privacy:metadata'] = 'The Leaked Passwords Detection plugin logs audit data about password resets to identify compromised accounts, but does not share or export this data externally.';
 $string['privacy:metadata:local_didactic_leakedpasswords_log'] = 'Log table storing information about users whose passwords matched weak or leaked passwords and were reset.';

@@ -96,7 +96,7 @@ $string['log_username'] = 'Anmeldename';
 
 $string['no_logs_found'] = 'Keine Protokolleinträge gefunden.';
 
-$string['pluginname'] = 'Erkennung kompromittierter Passwörter (Didactic)';
+$string['pluginname'] = 'Passwortsicherheits-Audit';
 
 $string['privacy:metadata'] = 'Das Plugin zur Erkennung kompromittierter Passwörter protokolliert Daten über Passwort-Rücksetzungen zur Identifizierung gefährdeter Konten, gibt diese Daten jedoch nicht an Dritte weiter.';
 $string['privacy:metadata:local_didactic_leakedpasswords_log'] = 'Protokolltabelle zur Speicherung von Informationen über Nutzer/innen, deren Passwörter mit schwachen oder kompromittierten Passwörtern übereinstimmten und zurückgesetzt wurden.';

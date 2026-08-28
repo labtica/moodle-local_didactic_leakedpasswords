@@ -96,7 +96,7 @@ $string['log_username'] = 'Nome utente';
 
 $string['no_logs_found'] = 'Nessun record di audit trovato.';
 
-$string['pluginname'] = 'Rilevamento Password Compromesse (Didactic)';
+$string['pluginname'] = 'Audit di sicurezza delle password';
 
 $string['privacy:metadata'] = 'Il plugin di rilevamento delle password compromesse registra i dati di audit relativi alle reimpostazioni delle password per identificare gli account compromessi, ma non condivide né esporta questi dati all\'esterno.';
 $string['privacy:metadata:local_didactic_leakedpasswords_log'] = 'Tabella di log che memorizza informazioni sugli utenti le cui password corrispondevano a password compromesse e sono state reimpostate.';
